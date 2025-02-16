@@ -9,6 +9,7 @@ import {
   Mesh,
   MeshBasicMaterial,
   Object3D,
+  Scene,
   Vector3,
 } from "three";
 import { BufferGeometryUtils } from "three/examples/jsm/Addons";
@@ -123,4 +124,34 @@ export const mergeMeshes = (meshes: Mesh[], material: Material): Mesh => {
   const mesh = new Mesh(mergedGeom, material);
 
   return mesh;
+};
+
+export const mergeGeometries = (geoms: BufferGeometry[]): BufferGeometry => {
+  const mergedGeom = BufferGeometryUtils.mergeGeometries(geoms);
+
+  return mergedGeom;
+};
+
+export const createInstanceMeshesScene = (scene: Scene) => {
+  let geometryToInstance = null;
+  let materialToInstance = null;
+
+  var geomNames: string[] = [];
+
+  scene.traverse((child) => {
+    if (child instanceof Mesh) {
+      if (!geomNames.includes(child.name)) {
+        geomNames.push(child.name);
+      }
+    }
+  });
+
+
+  // scene.traverse(child=>{
+  //   if(child instanceof Mesh && geomNames.includes())
+  //   {
+
+  //   }
+  // })
+
 };
