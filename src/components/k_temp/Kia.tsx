@@ -5,7 +5,7 @@ import SceneManager from "@/app/three/SceneManager";
 import React, { useEffect, useRef, useState } from "react";
 import { Object3D } from "three";
 import KiaWrapper from "./KiaWrapper";
-import { KiaContext } from "../context/kia/KiaContext";
+import { KiaContext } from "./KiaContext";
 
 const Kia = () => {
   const [imageNames, setImageNames] = useState<string[]>([]);
@@ -33,9 +33,11 @@ const Kia = () => {
   return (
     <>
       <Viewer ref={canvasRef} />
-      <KiaContext value={{ sm: sm, setSceneManager: setSm, model, setModel }}>
+      <KiaContext.Provider
+        value={{ sm: sm, setSceneManager: setSm, model, setModel }}
+      >
         <KiaWrapper imageNames={imageNames} />
-      </KiaContext>
+      </KiaContext.Provider>
     </>
   );
 };

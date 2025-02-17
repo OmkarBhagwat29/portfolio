@@ -22,7 +22,7 @@ import {
 } from "three-mesh-bvh";
 import { loadKiaModels } from "./KiaHelper";
 import { Sky } from "three/examples/jsm/Addons";
-import { useKiaContext } from "../context/kia/KiaContext";
+import { useKiaContext } from "./KiaContext";
 
 //add BVH extension three.js
 
@@ -87,9 +87,8 @@ const DisplayKiaModel = () => {
   useEffect(() => {
     if (sm?.scene) {
       const loadModel = async () => {
-        const { lowDetailModel, highDetailModel } = await loadKiaModels(
-          setLoadingStatus
-        );
+        const { lowDetailModel, highDetailModel } =
+          await loadKiaModels(setLoadingStatus);
 
         sm.lod.addLevel(lowDetailModel, 35);
 
@@ -121,6 +120,7 @@ const DisplayKiaModel = () => {
 
   return (
     <>
+
       <AddAmbientLight color="white" intensity={0.05} setLight={setAmbLight} />
 
       <AddDirectionalLight

@@ -1,8 +1,8 @@
 import React from "react";
-import Hss from "./Hss";
+import HSS from "../../../components/hss/HSS";
 
 const page = () => {
-  return <Hss />;
+  return <HSS />;
 };
 
 export default page;

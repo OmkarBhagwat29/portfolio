@@ -1,10 +1,12 @@
+import KIA from "@/components/kia/KIA";
 import React from "react";
-import Kia from "./Kia";
+//import Kia from "../../../components/k_temp/Kia";
 
 const page = () => {
   return (
     <>
-      <Kia />
+      {/* <Kia /> */}
+      <KIA />
     </>
   );
 };
