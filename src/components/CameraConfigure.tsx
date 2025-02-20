@@ -6,8 +6,7 @@ const CameraConfigure = () => {
   const { camera } = useThree();
 
   useEffect(() => {
-    camera.position.set(2, 2, 2);
-
+    camera.position.set(20, 20, 20);
 
     camera.near = 0.01;
     camera.far = 500;

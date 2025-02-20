@@ -7,6 +7,7 @@ export const configureMaterial = (material: MeshStandardMaterial) => {
     configureTombak(material);
   } else if (material.name === "#Clear Glass") {
     configureaGlass(material);
+    console.log(material);
   } else if (material.name === "#Fuge Hvid") {
     configureFugeHvid(material);
   } else if (material.name === "HSS Facade Fyld Panel") {
@@ -20,10 +21,10 @@ const configureaGlass = (material: MeshStandardMaterial) => {
   material.roughness = 0.1;
   material.metalness = 0.8;
 
-  material.color.setRGB(0.8, 0.9, 1.2); // Light blue tint (R, G, B)
+  material.color.setRGB(0.8, 0.9, 1); // Light blue tint (R, G, B)
 
   material.emissive.setRGB(0.1, 0.1, 0.3); // Subtle blue glow
-  material.emissiveIntensity = 0.5;
+  material.emissiveIntensity = 5;
 };
 
 const configureTombak = (material: MeshStandardMaterial) => {

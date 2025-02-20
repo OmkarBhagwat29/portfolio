@@ -3,15 +3,17 @@
 import React from "react";
 import DisplayHSSModel from "./DisplayHSSModel";
 import { Three } from "../Three";
-import { Box, OrbitControls, Sky } from "@react-three/drei";
+import { OrbitControls, Sky } from "@react-three/drei";
 import { Perf } from "r3f-perf";
 import LightConfiguration from "../LightConfiguration";
 import CameraConfigure from "../CameraConfigure";
 import RenderConfiguration from "./configurations/RenderConfiguration";
+import MediaPanel from "./ui/MediaPanel";
 
 const HSS = () => {
   return (
     <>
+      <MediaPanel />
       <Three>
         <Perf />
         <Sky />
@@ -19,7 +21,7 @@ const HSS = () => {
         <CameraConfigure />
         <RenderConfiguration />
         <axesHelper scale={5} />
-        <OrbitControls />
+        <OrbitControls enableDamping={false} />
         <DisplayHSSModel />
       </Three>
     </>
