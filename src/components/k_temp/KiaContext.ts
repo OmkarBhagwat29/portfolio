@@ -1,4 +1,4 @@
-import SceneManager from "@/app/three/SceneManager";
+import SceneManager from "@/components/k_temp/three/SceneManager";
 import { createContext, useContext } from "react";
 import { Object3D } from "three";
 

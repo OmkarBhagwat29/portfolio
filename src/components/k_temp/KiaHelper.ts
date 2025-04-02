@@ -1,5 +1,5 @@
-import { ChunkedLoader } from "@/app/three/libs/ChunkLoader";
-import { mergeMeshes } from "@/app/three/libs/ObjectHelper";
+import { ChunkedLoader } from "@/components/k_temp/three/libs/ChunkLoader";
+import { mergeMeshes } from "@/components/k_temp/three/libs/ObjectHelper";
 import { Material, Mesh, Object3D } from "three";
 
 export const loadKiaModels = async (

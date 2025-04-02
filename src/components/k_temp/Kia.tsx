@@ -1,7 +1,7 @@
 "use client";
 
-import Viewer from "@/app/three/Components/Viewer";
-import SceneManager from "@/app/three/SceneManager";
+import Viewer from "@/components/k_temp/three/Components/Viewer";
+import SceneManager from "@/components/k_temp/three/SceneManager";
 import React, { useEffect, useRef, useState } from "react";
 import { Object3D } from "three";
 import KiaWrapper from "./KiaWrapper";

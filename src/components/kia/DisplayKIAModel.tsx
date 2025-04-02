@@ -1,6 +1,5 @@
 import React from "react";
 import LODDisplay from "./LODDisplay";
-import BatchLoadKIA from "./BatchLoadKIA";
 import { Box } from "@react-three/drei";
 
 const DisplayKIAModel = () => {

@@ -2,11 +2,11 @@
 
 import React from "react";
 import DisplayHSSModel from "./DisplayHSSModel";
-import { Three } from "../Three";
+import { Three } from "../three/Three";
 import { OrbitControls, Sky } from "@react-three/drei";
 import { Perf } from "r3f-perf";
-import LightConfiguration from "../LightConfiguration";
-import CameraConfigure from "../CameraConfigure";
+import LightConfiguration from "../three/LightConfiguration";
+import CameraConfigure from "../three/CameraConfigure";
 import RenderConfiguration from "./configurations/RenderConfiguration";
 import MediaPanel from "./ui/MediaPanel";
 

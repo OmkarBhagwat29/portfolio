@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 import React, { Suspense, useEffect, useState } from "react";
 import DisplayKiaModel from "./DisplayKiaModel";
-import ImageGallerySidebar from "@/app/ui/ImageGallerySidebar";
+import ImageGallerySidebar from "@/components/k_temp/ui/ImageGallerySidebar";
 import KiaInfoSlide from "./KiaInfoSlide";
 import { useKiaContext } from "./KiaContext";
 

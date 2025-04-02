@@ -1,7 +1,7 @@
 import React, { Suspense, useEffect, useRef, useState } from "react";
 
-import LoadModels from "../LoadModels";
-import LoaderStatus from "../LoaderStatus";
+import LoadModels from "../loading/LoadModels";
+import LoaderStatus from "../loading/LoaderStatus";
 import { GLTF } from "three/examples/jsm/Addons";
 import { MeshStandardMaterial } from "three";
 import { ObjectMap, useThree } from "@react-three/fiber";

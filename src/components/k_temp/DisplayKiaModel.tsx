@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 "use client";
 
-import AddAmbientLight from "@/app/three/Components/Lights/AddAmbientLight";
+import AddAmbientLight from "@/components/k_temp/three/Components/Lights/AddAmbientLight";
 import {
   BufferGeometry,
   DirectionalLight,
@@ -13,7 +13,7 @@ import {
 } from "three";
 import React, { useEffect, useState } from "react";
 import { AmbientLight } from "three";
-import AddDirectionalLight from "@/app/three/Components/Lights/AddDirectionalLight";
+import AddDirectionalLight from "@/components/k_temp/three/Components/Lights/AddDirectionalLight";
 
 import {
   acceleratedRaycast,
@@ -120,7 +120,6 @@ const DisplayKiaModel = () => {
 
   return (
     <>
-
       <AddAmbientLight color="white" intensity={0.05} setLight={setAmbLight} />
 
       <AddDirectionalLight
